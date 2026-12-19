@@ -1,0 +1,5 @@
+{"cidade": "Brasilia_DF", "utc": "2026-12-05T10:53:09.019346+00:00", "status": "FALHA", "motivo": "ValueError: 50 locais: cobertura ou energia insuficiente para 5–10 estações"}
+{"cidade": "Brasilia_DF", "utc": "2026-12-05T10:54:57.820639+00:00", "status": "VALIDADA", "motivo": ""}
+{"cidade": "Goiania_GO", "utc": "2026-12-05T10:57:13.731939+00:00", "status": "VALIDADA", "motivo": ""}
+{"cidade": "Campo_Grande_MS", "utc": "2026-12-05T10:59:37.632867+00:00", "status": "VALIDADA", "motivo": ""}
+{"cidade": "Cuiaba_MT", "utc": "2026-12-05T11:03:30.193180+00:00", "status": "VALIDADA", "motivo": ""}

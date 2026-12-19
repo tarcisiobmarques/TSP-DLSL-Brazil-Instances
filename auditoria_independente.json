@@ -1,0 +1,818 @@
+{
+  "instancias": 200,
+  "cidades": 20,
+  "por_tamanho": {
+    "50": 20,
+    "100": 20,
+    "150": 20,
+    "200": 20,
+    "250": 20,
+    "300": 20,
+    "350": 20,
+    "400": 20,
+    "450": 20,
+    "500": 20
+  },
+  "registros": [
+    {
+      "instancia": "Belem-50",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Belem-100",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Belem-150",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Belem-200",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Belem-250",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Belem-300",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Belem-350",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Belem-400",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Belem-450",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Belem-500",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Belo_Horizonte-50",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Belo_Horizonte-100",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Belo_Horizonte-150",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Belo_Horizonte-200",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Belo_Horizonte-250",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Belo_Horizonte-300",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Belo_Horizonte-350",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Belo_Horizonte-400",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Belo_Horizonte-450",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Belo_Horizonte-500",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Brasilia-50",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Brasilia-100",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Brasilia-150",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Brasilia-200",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Brasilia-250",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Brasilia-300",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Brasilia-350",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Brasilia-400",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Brasilia-450",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Brasilia-500",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Campo_Grande-50",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Campo_Grande-100",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Campo_Grande-150",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Campo_Grande-200",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Campo_Grande-250",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Campo_Grande-300",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Campo_Grande-350",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Campo_Grande-400",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Campo_Grande-450",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Campo_Grande-500",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Cuiaba-50",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Cuiaba-100",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Cuiaba-150",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Cuiaba-200",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Cuiaba-250",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Cuiaba-300",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Cuiaba-350",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Cuiaba-400",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Cuiaba-450",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Cuiaba-500",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Curitiba-50",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Curitiba-100",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Curitiba-150",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Curitiba-200",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Curitiba-250",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Curitiba-300",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Curitiba-350",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Curitiba-400",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Curitiba-450",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Curitiba-500",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Florianopolis-50",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Florianopolis-100",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Florianopolis-150",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Florianopolis-200",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Florianopolis-250",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Florianopolis-300",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Florianopolis-350",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Florianopolis-400",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Florianopolis-450",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Florianopolis-500",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Fortaleza-50",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Fortaleza-100",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Fortaleza-150",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Fortaleza-200",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Fortaleza-250",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Fortaleza-300",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Fortaleza-350",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Fortaleza-400",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Fortaleza-450",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Fortaleza-500",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Goiania-50",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Goiania-100",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Goiania-150",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Goiania-200",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Goiania-250",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Goiania-300",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Goiania-350",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Goiania-400",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Goiania-450",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Goiania-500",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Joinville-50",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Joinville-100",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Joinville-150",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Joinville-200",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Joinville-250",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Joinville-300",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Joinville-350",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Joinville-400",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Joinville-450",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Joinville-500",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Londrina-50",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Londrina-100",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Londrina-150",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Londrina-200",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Londrina-250",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Londrina-300",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Londrina-350",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Londrina-400",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Londrina-450",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Londrina-500",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Macapa-50",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Macapa-100",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Macapa-150",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Macapa-200",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Macapa-250",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Macapa-300",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Macapa-350",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Macapa-400",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Macapa-450",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Macapa-500",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Manaus-50",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Manaus-100",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Manaus-150",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Manaus-200",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Manaus-250",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Manaus-300",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Manaus-350",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Manaus-400",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Manaus-450",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Manaus-500",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Natal-50",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Natal-100",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Natal-150",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Natal-200",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Natal-250",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Natal-300",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Natal-350",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Natal-400",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Natal-450",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Natal-500",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Porto_Velho-50",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Porto_Velho-100",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Porto_Velho-150",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Porto_Velho-200",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Porto_Velho-250",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Porto_Velho-300",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Porto_Velho-350",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Porto_Velho-400",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Porto_Velho-450",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Porto_Velho-500",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Recife-50",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Recife-100",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Recife-150",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Recife-200",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Recife-250",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Recife-300",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Recife-350",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Recife-400",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Recife-450",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Recife-500",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Rio_de_Janeiro-50",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Rio_de_Janeiro-100",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Rio_de_Janeiro-150",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Rio_de_Janeiro-200",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Rio_de_Janeiro-250",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Rio_de_Janeiro-300",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Rio_de_Janeiro-350",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Rio_de_Janeiro-400",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Rio_de_Janeiro-450",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Rio_de_Janeiro-500",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Salvador-50",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Salvador-100",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Salvador-150",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Salvador-200",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Salvador-250",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Salvador-300",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Salvador-350",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Salvador-400",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Salvador-450",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Salvador-500",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Sao_Paulo-50",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Sao_Paulo-100",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Sao_Paulo-150",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Sao_Paulo-200",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Sao_Paulo-250",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Sao_Paulo-300",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Sao_Paulo-350",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Sao_Paulo-400",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Sao_Paulo-450",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Sao_Paulo-500",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Uberlandia-50",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Uberlandia-100",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Uberlandia-150",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Uberlandia-200",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Uberlandia-250",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Uberlandia-300",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Uberlandia-350",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Uberlandia-400",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Uberlandia-450",
+      "estado": "validada"
+    },
+    {
+      "instancia": "Uberlandia-500",
+      "estado": "validada"
+    }
+  ]
+}

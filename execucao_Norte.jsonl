@@ -1,0 +1,5 @@
+{"cidade": "Manaus_AM", "utc": "2026-12-05T10:53:54.131537+00:00", "status": "FALHA", "motivo": "ValueError: 50 locais: cobertura ou energia insuficiente para 5–10 estações"}
+{"cidade": "Manaus_AM", "utc": "2026-12-05T10:54:54.440432+00:00", "status": "VALIDADA", "motivo": ""}
+{"cidade": "Belem_PA", "utc": "2026-12-05T10:58:09.276293+00:00", "status": "VALIDADA", "motivo": ""}
+{"cidade": "Porto_Velho_RO", "utc": "2026-12-05T11:00:05.302457+00:00", "status": "VALIDADA", "motivo": ""}
+{"cidade": "Macapa_AP", "utc": "2026-12-05T11:02:30.567404+00:00", "status": "VALIDADA", "motivo": ""}

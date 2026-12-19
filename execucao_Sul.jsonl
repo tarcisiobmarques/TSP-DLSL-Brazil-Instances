@@ -1,0 +1,5 @@
+{"cidade": "Curitiba_PR", "utc": "2026-12-05T10:58:16.086847+00:00", "status": "VALIDADA", "motivo": ""}
+{"cidade": "Porto_Alegre_RS", "utc": "2026-12-05T10:59:38.228752+00:00", "status": "FALHA", "motivo": "RuntimeError: https://overpass-api.de/api/interpreter: HTTPError 503 Server Error: Service Unavailable | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTPError 504 Server Error: Gateway Timeout | https://overpass.private.coffee/api/interpreter: JSONDecodeError Expecting value: line 1 column 1 (char 0) | https://overpass-api.de/api/interpreter: HTTPError 429 Client Error: Too Many Requests | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTPError 504 Server Error: Gateway Timeout | https://overpass.private.coffee/api/interpreter: JSONDecodeError Expecting value: line 1 column 1 (char 0)"}
+{"cidade": "Florianopolis_SC", "utc": "2026-12-05T11:03:06.855680+00:00", "status": "VALIDADA", "motivo": ""}
+{"cidade": "Joinville_SC", "utc": "2026-12-05T11:06:28.641578+00:00", "status": "VALIDADA", "motivo": ""}
+{"cidade": "Londrina_PR", "utc": "2026-12-05T11:09:23.832712+00:00", "status": "VALIDADA", "motivo": ""}
